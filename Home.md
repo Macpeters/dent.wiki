@@ -1,6 +1,6 @@
-The purpose of this project: to provide an easy way for people to find the dentist they are looking for.
+## The purpose of this project: to provide an easy way for people to find the dentist they are looking for.
 
-Users can:
+### Users can:
 * Create a practice and list any professionals who work out of that practice
 * Create a public profile to list any professional associations they have (if they work out of multiple practices), their specialties, etc.
 * Search through the database of public listings of professionals and practices
@@ -8,5 +8,5 @@ Users can:
 
 
 
-Archetecture:
+### Archetecture:
 * [Models](https://github.com/Macpeters/dent/wiki/Models)
