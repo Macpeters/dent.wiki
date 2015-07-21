@@ -7,4 +7,6 @@
     * nitrous oxide
     * whitening
     * emergency dental
+* insurance accepted
+
 
