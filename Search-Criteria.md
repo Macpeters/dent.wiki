@@ -1,4 +1,4 @@
-* city
+* city/neighbourhood
 * specialties: 
     * children 
     * root canals
@@ -7,3 +7,4 @@
     * nitrous oxide
     * whitening
     * emergency dental
+
