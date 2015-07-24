@@ -2,6 +2,7 @@
 * username
 * bio
 * profile_pic
+* email
 
 
 ## Practice:
